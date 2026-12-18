@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+cloud_integration/*.so
+cloud_integration/results/
+cloud_integration/training_data/
+cloud_integration/arterial_variants/train*/
+cloud_integration/models/
+jobs/

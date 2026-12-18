@@ -1,0 +1,221 @@
+{
+  "name": "arterial",
+  "lanes": 2,
+  "intersections": [
+    {
+      "tl": "J0",
+      "x": 0.0,
+      "approaches": {
+        "n": {
+          "edge": "N0_J0",
+          "upstream": null,
+          "length": 239.6
+        },
+        "s": {
+          "edge": "S0_J0",
+          "upstream": null,
+          "length": 239.6
+        },
+        "w": {
+          "edge": "W_J0",
+          "upstream": null,
+          "length": 289.6
+        },
+        "e": {
+          "edge": "J1_J0",
+          "upstream": {
+            "tl": "J1",
+            "approach": "e"
+          },
+          "length": 229.2
+        }
+      },
+      "phases": [
+        [
+          42,
+          "GGGgrrrrGGGgrrrr"
+        ],
+        [
+          3,
+          "yyyyrrrryyyyrrrr"
+        ],
+        [
+          42,
+          "rrrrGGGgrrrrGGGg"
+        ],
+        [
+          3,
+          "rrrryyyyrrrryyyy"
+        ]
+      ]
+    },
+    {
+      "tl": "J1",
+      "x": 250.0,
+      "approaches": {
+        "n": {
+          "edge": "N1_J1",
+          "upstream": null,
+          "length": 239.6
+        },
+        "s": {
+          "edge": "S1_J1",
+          "upstream": null,
+          "length": 239.6
+        },
+        "w": {
+          "edge": "J0_J1",
+          "upstream": {
+            "tl": "J0",
+            "approach": "w"
+          },
+          "length": 229.2
+        },
+        "e": {
+          "edge": "J2_J1",
+          "upstream": {
+            "tl": "J2",
+            "approach": "e"
+          },
+          "length": 229.2
+        }
+      },
+      "phases": [
+        [
+          42,
+          "GGGgrrrrGGGgrrrr"
+        ],
+        [
+          3,
+          "yyyyrrrryyyyrrrr"
+        ],
+        [
+          42,
+          "rrrrGGGgrrrrGGGg"
+        ],
+        [
+          3,
+          "rrrryyyyrrrryyyy"
+        ]
+      ]
+    },
+    {
+      "tl": "J2",
+      "x": 500.0,
+      "approaches": {
+        "n": {
+          "edge": "N2_J2",
+          "upstream": null,
+          "length": 239.6
+        },
+        "s": {
+          "edge": "S2_J2",
+          "upstream": null,
+          "length": 239.6
+        },
+        "w": {
+          "edge": "J1_J2",
+          "upstream": {
+            "tl": "J1",
+            "approach": "w"
+          },
+          "length": 229.2
+        },
+        "e": {
+          "edge": "J3_J2",
+          "upstream": {
+            "tl": "J3",
+            "approach": "e"
+          },
+          "length": 229.2
+        }
+      },
+      "phases": [
+        [
+          42,
+          "GGGgrrrrGGGgrrrr"
+        ],
+        [
+          3,
+          "yyyyrrrryyyyrrrr"
+        ],
+        [
+          42,
+          "rrrrGGGgrrrrGGGg"
+        ],
+        [
+          3,
+          "rrrryyyyrrrryyyy"
+        ]
+      ]
+    },
+    {
+      "tl": "J3",
+      "x": 750.0,
+      "approaches": {
+        "n": {
+          "edge": "N3_J3",
+          "upstream": null,
+          "length": 239.6
+        },
+        "s": {
+          "edge": "S3_J3",
+          "upstream": null,
+          "length": 239.6
+        },
+        "w": {
+          "edge": "J2_J3",
+          "upstream": {
+            "tl": "J2",
+            "approach": "w"
+          },
+          "length": 229.2
+        },
+        "e": {
+          "edge": "E_J3",
+          "upstream": null,
+          "length": 289.6
+        }
+      },
+      "phases": [
+        [
+          42,
+          "GGGgrrrrGGGgrrrr"
+        ],
+        [
+          3,
+          "yyyyrrrryyyyrrrr"
+        ],
+        [
+          42,
+          "rrrrGGGgrrrrGGGg"
+        ],
+        [
+          3,
+          "rrrryyyyrrrryyyy"
+        ]
+      ]
+    }
+  ],
+  "kpi_edges": [
+    "N0_J0",
+    "S0_J0",
+    "W_J0",
+    "J1_J0",
+    "N1_J1",
+    "S1_J1",
+    "J0_J1",
+    "J2_J1",
+    "N2_J2",
+    "S2_J2",
+    "J1_J2",
+    "J3_J2",
+    "N3_J3",
+    "S3_J3",
+    "J2_J3",
+    "E_J3"
+  ],
+  "spacing": 250.0,
+  "speed": 13.89,
+  "zone_length": 80.0
+}

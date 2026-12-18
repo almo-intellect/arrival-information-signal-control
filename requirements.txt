@@ -1,0 +1,18 @@
+# Versions recorded in the run provenance (Linux x86_64, Python 3.12.3).
+# torch was the CUDA 12.8 build; for a CPU-only machine use torch==2.11.0 from PyPI instead.
+--extra-index-url https://download.pytorch.org/whl/cu128
+eclipse-sumo==1.24.0
+sumolib==1.24.0
+traci==1.24.0
+libsumo==1.24.0
+numpy==2.4.3
+scipy==1.18.1
+torch==2.11.0+cu128
+
+# Used by the analysis, real-traffic and figure scripts; versions not recorded in the provenance.
+pandas
+matplotlib
+
+# Installed separately, under their own licences (see README.md):
+#   Timestral:  pip install "git+https://github.com/mistralai/timestral.git@a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+#   Chronos-2:  pip install chronos-forecasting==3.0.0   (a separate environment was used)

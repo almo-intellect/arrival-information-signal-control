@@ -1,0 +1,72 @@
+{
+ "none": "none/h25/w1/aydt2",
+ "recent": "recent/h60/w0.5/aydt4",
+ "projection": "projection/h60/w0.5/aydt4",
+ "dispersed": "dispersed/h60/w0.5/aydt4",
+ "shared": "shared/h60/w0.5/aydt4",
+ "ridge": "ridge/h60/w0.7/aydt4",
+ "compact": "compact/h40/w1/aydt3",
+ "truth": "truth/h40/w1/aydt3",
+ "models": [
+  "general_s0/h40/w1/aydt3",
+  "general_s1/h40/w1/aydt3",
+  "general_s2/h40/w1/aydt3",
+  "general_s3/h40/w1/aydt3",
+  "general_s4/h40/w1/aydt3"
+ ],
+ "streets": [
+  "base",
+  "short",
+  "long",
+  "slow",
+  "fast",
+  "mixed",
+  "six"
+ ],
+ "fm_streets": [
+  "base",
+  "long",
+  "slow",
+  "fast"
+ ],
+ "cases": {
+  "miss20": [
+   "x55",
+   "x85"
+  ],
+  "far_dead": [
+   "x55",
+   "x85"
+  ],
+  "turns20": [
+   "x40",
+   "x55"
+  ],
+  "mixed_turns": [
+   "x40",
+   "x55"
+  ],
+  "cross1_turns": [
+   "x40",
+   "x55"
+  ],
+  "wide_turns": [
+   "x40",
+   "x55"
+  ]
+ },
+ "original": {
+  "none": "none/h20/w1/-",
+  "projection": "projection/h25/w0.5/-",
+  "compact": "compact/h25/w0.5/-",
+  "positions": "positions/h25/w0.5/-"
+ },
+ "schedule": {
+  "none": "none/h25/w1/aydQ",
+  "projection": "projection/h40/w0.7/aydQ",
+  "shared": "shared/h40/w0.7/aydQ",
+  "compact": "compact/h40/w0.7/aydQ"
+ },
+ "foundation": "timestral-123M/h60/w0.7/aydt4",
+ "chronos2": "chronos2/h60/w0.5/aydt4"
+}
