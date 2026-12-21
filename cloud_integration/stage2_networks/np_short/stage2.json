@@ -1,0 +1,27 @@
+{
+ "name": "np_short",
+ "family": "N-p",
+ "design": "Study-1 street short with pedestrian crossings",
+ "builder": "c_networks.py",
+ "signals": 4,
+ "kmh": 50.0,
+ "xs": [
+  0.0,
+  150.0,
+  300.0,
+  450.0
+ ],
+ "entry_m": 300.0,
+ "cross_m": 250.0,
+ "sidewalks": true,
+ "feeder_m": null,
+ "pedestrians": {
+  "walk_s": 7.0,
+  "clearance_speed": 1.0668,
+  "all_red_s": 2.0,
+  "per_crossing_per_hour": 60.0,
+  "design_values": "unverified, see c_pedestrians.py"
+ },
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0",
+ "tls_method": "netconvert"
+}

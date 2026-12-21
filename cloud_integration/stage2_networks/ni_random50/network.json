@@ -1,0 +1,114 @@
+{
+  "name": "ni_random50",
+  "lanes": 2,
+  "intersections": [
+    {
+      "tl": "J0",
+      "x": 0.0,
+      "approaches": {
+        "n": {
+          "edge": "N0_J0",
+          "upstream": null,
+          "length": 689.6,
+          "lanes": 2,
+          "far_pos": 365.6,
+          "chain": [
+            {
+              "edge": "N0_J0",
+              "length": 689.6,
+              "to_stop": 0.0,
+              "feeder": null
+            },
+            {
+              "edge": "NE0_N0",
+              "length": 150.0,
+              "to_stop": 689.7,
+              "feeder": null
+            }
+          ]
+        },
+        "s": {
+          "edge": "S0_J0",
+          "upstream": null,
+          "length": 689.6,
+          "lanes": 2,
+          "far_pos": 365.6,
+          "chain": [
+            {
+              "edge": "S0_J0",
+              "length": 689.6,
+              "to_stop": 0.0,
+              "feeder": null
+            },
+            {
+              "edge": "SE0_S0",
+              "length": 150.0,
+              "to_stop": 689.7,
+              "feeder": null
+            }
+          ]
+        },
+        "w": {
+          "edge": "W_J0",
+          "upstream": null,
+          "length": 689.6,
+          "lanes": 2,
+          "far_pos": 365.6,
+          "chain": [
+            {
+              "edge": "W_J0",
+              "length": 689.6,
+              "to_stop": 0.0,
+              "feeder": null
+            }
+          ]
+        },
+        "e": {
+          "edge": "E_J0",
+          "upstream": null,
+          "length": 689.6,
+          "lanes": 2,
+          "far_pos": 365.6,
+          "chain": [
+            {
+              "edge": "E_J0",
+              "length": 689.6,
+              "to_stop": 0.0,
+              "feeder": null
+            }
+          ]
+        }
+      },
+      "phases": [
+        [
+          42.0,
+          "GGGgrrrrGGGgrrrr"
+        ],
+        [
+          3.0,
+          "yyyyrrrryyyyrrrr"
+        ],
+        [
+          42.0,
+          "rrrrGGGgrrrrGGGg"
+        ],
+        [
+          3.0,
+          "rrrryyyyrrrryyyy"
+        ]
+      ]
+    }
+  ],
+  "kpi_edges": [
+    "N0_J0",
+    "S0_J0",
+    "W_J0",
+    "E_J0"
+  ],
+  "spacing": 0.0,
+  "spacings": [],
+  "speed": 13.89,
+  "zone_length": 80.0,
+  "far_pos": 15.0,
+  "cross_lanes": 2
+}

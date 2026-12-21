@@ -1,0 +1,40 @@
+{
+ "name": "na_eight",
+ "family": "N-a",
+ "design": "eight signals, 450-m blocks at 40 km/h",
+ "builder": "arterial/build_network.py",
+ "options": [
+  "--spacing",
+  "450",
+  "--count",
+  "8",
+  "--kmh",
+  "40"
+ ],
+ "signals": 8,
+ "blocks_m": [
+  450.0,
+  450.0,
+  450.0,
+  450.0,
+  450.0,
+  450.0,
+  450.0
+ ],
+ "kmh": 40.0,
+ "block_travel_s": [
+  40.5,
+  40.5,
+  40.5,
+  40.5,
+  40.5,
+  40.5,
+  40.5
+ ],
+ "inside_training_ranges": {
+  "spacing": true,
+  "speed": true
+ },
+ "generator_seed": null,
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0"
+}

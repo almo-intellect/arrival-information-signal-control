@@ -1,0 +1,17 @@
+{
+ "name": "ni_fast70",
+ "family": "N-i",
+ "design": "isolated signal, 70 km/h, random arrivals",
+ "builder": "c_networks.py",
+ "signals": 1,
+ "kmh": 70,
+ "xs": [
+  0.0
+ ],
+ "entry_m": 700.0,
+ "cross_m": 700.0,
+ "sidewalks": false,
+ "feeder_m": null,
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0",
+ "tls_method": "netconvert"
+}

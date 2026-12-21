@@ -1,0 +1,660 @@
+{
+  "name": "np_long",
+  "lanes": 2,
+  "intersections": [
+    {
+      "tl": "J0",
+      "x": 0.0,
+      "approaches": {
+        "n": {
+          "edge": "N0_J0",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "N0_J0_1",
+            "N0_J0_2"
+          ],
+          "out_edge": "J0_N0"
+        },
+        "s": {
+          "edge": "S0_J0",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "S0_J0_1",
+            "S0_J0_2"
+          ],
+          "out_edge": "J0_S0"
+        },
+        "w": {
+          "edge": "W_J0",
+          "upstream": null,
+          "length": 289.6,
+          "lanes": 2,
+          "lane_ids": [
+            "W_J0_1",
+            "W_J0_2"
+          ],
+          "out_edge": "J0_W"
+        },
+        "e": {
+          "edge": "J1_J0",
+          "upstream": {
+            "tl": "J1",
+            "approach": "e"
+          },
+          "length": 379.2,
+          "lanes": 2,
+          "lane_ids": [
+            "J1_J0_1",
+            "J1_J0_2"
+          ],
+          "out_edge": "J0_J1"
+        }
+      },
+      "phases": [
+        [
+          42.0,
+          "GGGgrrrrGGGgrrrrrGrG"
+        ],
+        [
+          3.0,
+          "yyyyrrrryyyyrrrrrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ],
+        [
+          42.0,
+          "rrrrGGGgrrrrGGGgGrGr"
+        ],
+        [
+          3.0,
+          "rrrryyyyrrrryyyyrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ]
+      ],
+      "phase_groups": [
+        "NS",
+        null,
+        null,
+        "EW",
+        null,
+        null
+      ],
+      "link_groups": [
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        null,
+        null,
+        null,
+        null
+      ],
+      "crossing_info": [
+        {
+          "id": ":J0_c0",
+          "link": 16,
+          "arm": "n",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J0_c1",
+          "link": 17,
+          "arm": "e",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J0_c2",
+          "link": 18,
+          "arm": "s",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J0_c3",
+          "link": 19,
+          "arm": "w",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        }
+      ],
+      "crossings": {
+        ":J0_c0": "EW",
+        ":J0_c1": "NS",
+        ":J0_c2": "EW",
+        ":J0_c3": "NS"
+      },
+      "ped_min_green": {
+        "NS": 19,
+        "EW": 19
+      }
+    },
+    {
+      "tl": "J1",
+      "x": 400.0,
+      "approaches": {
+        "n": {
+          "edge": "N1_J1",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "N1_J1_1",
+            "N1_J1_2"
+          ],
+          "out_edge": "J1_N1"
+        },
+        "s": {
+          "edge": "S1_J1",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "S1_J1_1",
+            "S1_J1_2"
+          ],
+          "out_edge": "J1_S1"
+        },
+        "w": {
+          "edge": "J0_J1",
+          "upstream": {
+            "tl": "J0",
+            "approach": "w"
+          },
+          "length": 379.2,
+          "lanes": 2,
+          "lane_ids": [
+            "J0_J1_1",
+            "J0_J1_2"
+          ],
+          "out_edge": "J1_J0"
+        },
+        "e": {
+          "edge": "J2_J1",
+          "upstream": {
+            "tl": "J2",
+            "approach": "e"
+          },
+          "length": 379.2,
+          "lanes": 2,
+          "lane_ids": [
+            "J2_J1_1",
+            "J2_J1_2"
+          ],
+          "out_edge": "J1_J2"
+        }
+      },
+      "phases": [
+        [
+          42.0,
+          "GGGgrrrrGGGgrrrrrGrG"
+        ],
+        [
+          3.0,
+          "yyyyrrrryyyyrrrrrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ],
+        [
+          42.0,
+          "rrrrGGGgrrrrGGGgGrGr"
+        ],
+        [
+          3.0,
+          "rrrryyyyrrrryyyyrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ]
+      ],
+      "phase_groups": [
+        "NS",
+        null,
+        null,
+        "EW",
+        null,
+        null
+      ],
+      "link_groups": [
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        null,
+        null,
+        null,
+        null
+      ],
+      "crossing_info": [
+        {
+          "id": ":J1_c0",
+          "link": 16,
+          "arm": "n",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J1_c1",
+          "link": 17,
+          "arm": "e",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J1_c2",
+          "link": 18,
+          "arm": "s",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J1_c3",
+          "link": 19,
+          "arm": "w",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        }
+      ],
+      "crossings": {
+        ":J1_c0": "EW",
+        ":J1_c1": "NS",
+        ":J1_c2": "EW",
+        ":J1_c3": "NS"
+      },
+      "ped_min_green": {
+        "NS": 19,
+        "EW": 19
+      }
+    },
+    {
+      "tl": "J2",
+      "x": 800.0,
+      "approaches": {
+        "n": {
+          "edge": "N2_J2",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "N2_J2_1",
+            "N2_J2_2"
+          ],
+          "out_edge": "J2_N2"
+        },
+        "s": {
+          "edge": "S2_J2",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "S2_J2_1",
+            "S2_J2_2"
+          ],
+          "out_edge": "J2_S2"
+        },
+        "w": {
+          "edge": "J1_J2",
+          "upstream": {
+            "tl": "J1",
+            "approach": "w"
+          },
+          "length": 379.2,
+          "lanes": 2,
+          "lane_ids": [
+            "J1_J2_1",
+            "J1_J2_2"
+          ],
+          "out_edge": "J2_J1"
+        },
+        "e": {
+          "edge": "J3_J2",
+          "upstream": {
+            "tl": "J3",
+            "approach": "e"
+          },
+          "length": 379.2,
+          "lanes": 2,
+          "lane_ids": [
+            "J3_J2_1",
+            "J3_J2_2"
+          ],
+          "out_edge": "J2_J3"
+        }
+      },
+      "phases": [
+        [
+          42.0,
+          "GGGgrrrrGGGgrrrrrGrG"
+        ],
+        [
+          3.0,
+          "yyyyrrrryyyyrrrrrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ],
+        [
+          42.0,
+          "rrrrGGGgrrrrGGGgGrGr"
+        ],
+        [
+          3.0,
+          "rrrryyyyrrrryyyyrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ]
+      ],
+      "phase_groups": [
+        "NS",
+        null,
+        null,
+        "EW",
+        null,
+        null
+      ],
+      "link_groups": [
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        null,
+        null,
+        null,
+        null
+      ],
+      "crossing_info": [
+        {
+          "id": ":J2_c0",
+          "link": 16,
+          "arm": "n",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J2_c1",
+          "link": 17,
+          "arm": "e",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J2_c2",
+          "link": 18,
+          "arm": "s",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J2_c3",
+          "link": 19,
+          "arm": "w",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        }
+      ],
+      "crossings": {
+        ":J2_c0": "EW",
+        ":J2_c1": "NS",
+        ":J2_c2": "EW",
+        ":J2_c3": "NS"
+      },
+      "ped_min_green": {
+        "NS": 19,
+        "EW": 19
+      }
+    },
+    {
+      "tl": "J3",
+      "x": 1200.0,
+      "approaches": {
+        "n": {
+          "edge": "N3_J3",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "N3_J3_1",
+            "N3_J3_2"
+          ],
+          "out_edge": "J3_N3"
+        },
+        "s": {
+          "edge": "S3_J3",
+          "upstream": null,
+          "length": 239.6,
+          "lanes": 2,
+          "lane_ids": [
+            "S3_J3_1",
+            "S3_J3_2"
+          ],
+          "out_edge": "J3_S3"
+        },
+        "w": {
+          "edge": "J2_J3",
+          "upstream": {
+            "tl": "J2",
+            "approach": "w"
+          },
+          "length": 379.2,
+          "lanes": 2,
+          "lane_ids": [
+            "J2_J3_1",
+            "J2_J3_2"
+          ],
+          "out_edge": "J3_J2"
+        },
+        "e": {
+          "edge": "E_J3",
+          "upstream": null,
+          "length": 289.6,
+          "lanes": 2,
+          "lane_ids": [
+            "E_J3_1",
+            "E_J3_2"
+          ],
+          "out_edge": "J3_E"
+        }
+      },
+      "phases": [
+        [
+          42.0,
+          "GGGgrrrrGGGgrrrrrGrG"
+        ],
+        [
+          3.0,
+          "yyyyrrrryyyyrrrrrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ],
+        [
+          42.0,
+          "rrrrGGGgrrrrGGGgGrGr"
+        ],
+        [
+          3.0,
+          "rrrryyyyrrrryyyyrrrr"
+        ],
+        [
+          2.0,
+          "rrrrrrrrrrrrrrrrrrrr"
+        ]
+      ],
+      "phase_groups": [
+        "NS",
+        null,
+        null,
+        "EW",
+        null,
+        null
+      ],
+      "link_groups": [
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        "NS",
+        "NS",
+        "NS",
+        "NS",
+        "EW",
+        "EW",
+        "EW",
+        "EW",
+        null,
+        null,
+        null,
+        null
+      ],
+      "crossing_info": [
+        {
+          "id": ":J3_c0",
+          "link": 16,
+          "arm": "n",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J3_c1",
+          "link": 17,
+          "arm": "e",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J3_c2",
+          "link": 18,
+          "arm": "s",
+          "group": "EW",
+          "length": 12.8,
+          "ped_min": 19
+        },
+        {
+          "id": ":J3_c3",
+          "link": 19,
+          "arm": "w",
+          "group": "NS",
+          "length": 12.8,
+          "ped_min": 19
+        }
+      ],
+      "crossings": {
+        ":J3_c0": "EW",
+        ":J3_c1": "NS",
+        ":J3_c2": "EW",
+        ":J3_c3": "NS"
+      },
+      "ped_min_green": {
+        "NS": 19,
+        "EW": 19
+      }
+    }
+  ],
+  "kpi_edges": [
+    "N0_J0",
+    "S0_J0",
+    "W_J0",
+    "J1_J0",
+    "N1_J1",
+    "S1_J1",
+    "J0_J1",
+    "J2_J1",
+    "N2_J2",
+    "S2_J2",
+    "J1_J2",
+    "J3_J2",
+    "N3_J3",
+    "S3_J3",
+    "J2_J3",
+    "E_J3"
+  ],
+  "spacing": 400.0,
+  "spacings": [
+    400.0,
+    400.0,
+    400.0
+  ],
+  "speed": 13.89,
+  "zone_length": 80.0,
+  "far_pos": 15.0,
+  "cross_lanes": 2,
+  "pedestrian_rules": {
+    "walk": 7.0,
+    "ped_speed": 1.0668,
+    "all_red": 2.0,
+    "vehicle_min_green": 10.0,
+    "per_crossing_per_hour": 60.0,
+    "status": "design values unverified (c_pedestrians.py)"
+  }
+}

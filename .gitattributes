@@ -1,0 +1,2 @@
+# Keep every file byte for byte: the SHA-256 checks of the Stage-2 freeze record need the line ends as they are.
+* -text

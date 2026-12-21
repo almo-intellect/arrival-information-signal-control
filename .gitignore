@@ -7,3 +7,8 @@ cloud_integration/training_data/
 cloud_integration/arterial_variants/train*/
 cloud_integration/models/
 jobs/
+cloud_integration/stage2_networks/calibration/machine_test_*.json
+vast_results/
+manuscript*/figures/*.png
+manuscript*/figures/*.pdf
+manuscript*/figures/*.data.json

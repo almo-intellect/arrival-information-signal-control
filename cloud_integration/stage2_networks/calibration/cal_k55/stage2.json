@@ -1,0 +1,28 @@
+{
+ "name": "cal_k55",
+ "family": "calibration",
+ "design": "base layout at 55 km/h: discharge for na_rand3 (55 km/h)",
+ "builder": "arterial/build_network.py",
+ "options": [
+  "--kmh",
+  "55"
+ ],
+ "signals": 4,
+ "blocks_m": [
+  250.0,
+  250.0,
+  250.0
+ ],
+ "kmh": 55.0,
+ "block_travel_s": [
+  16.4,
+  16.4,
+  16.4
+ ],
+ "inside_training_ranges": {
+  "spacing": true,
+  "speed": true
+ },
+ "generator_seed": null,
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0"
+}

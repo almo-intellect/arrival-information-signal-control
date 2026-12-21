@@ -1,0 +1,28 @@
+{
+ "name": "cal_k80",
+ "family": "calibration",
+ "design": "base layout at 80 km/h: discharge for na_fast",
+ "builder": "arterial/build_network.py",
+ "options": [
+  "--kmh",
+  "80"
+ ],
+ "signals": 4,
+ "blocks_m": [
+  250.0,
+  250.0,
+  250.0
+ ],
+ "kmh": 80.0,
+ "block_travel_s": [
+  11.3,
+  11.3,
+  11.3
+ ],
+ "inside_training_ranges": {
+  "spacing": true,
+  "speed": false
+ },
+ "generator_seed": null,
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0"
+}

@@ -1,0 +1,30 @@
+{
+ "name": "na_short",
+ "family": "N-a",
+ "design": "120-m blocks at 50 km/h: blocks below the training range",
+ "builder": "arterial/build_network.py",
+ "options": [
+  "--spacing",
+  "120",
+  "--kmh",
+  "50"
+ ],
+ "signals": 4,
+ "blocks_m": [
+  120.0,
+  120.0,
+  120.0
+ ],
+ "kmh": 50.0,
+ "block_travel_s": [
+  8.6,
+  8.6,
+  8.6
+ ],
+ "inside_training_ranges": {
+  "spacing": false,
+  "speed": true
+ },
+ "generator_seed": null,
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0"
+}
