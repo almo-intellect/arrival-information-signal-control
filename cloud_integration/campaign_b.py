@@ -10,6 +10,7 @@ An arm is  <forecast>/h<horizon>/w<weight>/<options>  with the options of the co
     u, v  a stop costs 1 s, 2 s
     p  true positions of the vehicles on the link (arm truth: with the shared plans beyond the link)
     1-9  plans with up to this many changes of light (branch and bound)      s  a stop costs the time lost by braking and accelerating
+A further part g<seconds> (e.g. none/h25/w1/aydt2/g90) sets the maximum green of the planner and of the signal actuator (default 50 s; Stage 0).
 Forecasts as in campaign.py (none, projection, compact, recent, ridge, stock, <type>_s<seed>, replay-<variant>, positions, timestral-...).
 
 Scenario: moderate, heavy, rush (as before) or x<percent>: demand at that share of capacity from minute 10 to 45, 60% of it before and after.
@@ -59,12 +60,14 @@ def capacity_plan(network, percent, hours=1):
 
 def parse(arm):
     parts = arm.split("/")
-    spec = {"kind": parts[0].replace("+check", ""), "check": parts[0].endswith("+check"), "horizon": None, "weight": None, "options": ""}
+    spec = {"kind": parts[0].replace("+check", ""), "check": parts[0].endswith("+check"), "horizon": None, "weight": None, "options": "", "max_green": None}
     for p in parts[1:]:
         if p[0] == "h" and p[1:].isdigit():
             spec["horizon"] = int(p[1:])
         elif p[0] == "w":
             spec["weight"] = float(p[1:])
+        elif p[0] == "g" and p[1:].isdigit():
+            spec["max_green"] = int(p[1:])
         elif p != "-":
             spec["options"] = p
     return spec
@@ -207,8 +210,14 @@ def make_run_class():
                 for a in arrivals:
                     if forecast is not None:
                         rate = np.repeat(np.asarray(forecast[a], float) / ns.BIN_SECONDS, ns.BIN_SECONDS)[self._age:]
-                        start, lag = int(round(light.zone_travel[a])), int(round(light.travel_time[a]))
-                        for s in range(start + max(lag - self._age, 0), min(cfg.horizon, start + len(rate))):
+                        # rate[0] is now (the forecast's age is cut off). Zone entries sooner than the link's travel time (from the start
+                        # of the approach link to the stop-line zone at the speed limit) are vehicles already on the link, counted above
+                        # from their positions; the forecast adds only the later ones. Deviation 1 (experiments/CAMPAIGN_C_DEVIATIONS.md,
+                        # 2026-12-20): the forecast began at the far loop's travel time minus the forecast's age, so the vehicles reaching
+                        # the zone between that time and the link's travel time were counted twice
+                        start = int(round(light.zone_travel[a]))
+                        link_time = int(round(max(light.lengths[a] - light.zone_lengths[a], 0.0) / self.network["speed"]))
+                        for s in range(start + link_time, min(cfg.horizon, start + len(rate))):
                             arrivals[a][s] += rate[s - start]
             if "q" in self.options and green is not None:
                 queues = {a: q + (0.0 if blocked.get(a) else self.queue_behind(light, a)) for a, q in queues.items()}
@@ -313,6 +322,12 @@ def run_job(job, port):
         run = make_run_class()(controller, stored or "heavy", seed, end=7200.0 if warm else 3600.0, network=network, forecaster=forecaster, with_baselines=False, port=port, sensors=condition["sensors"],
                                check=spec["check"], route_file=routes_for(condition, scenario, network, tmp), base_program="0")
         run.turn_share = condition["turn"]
+        if spec["max_green"]:   # Stage 0: the same rules with another maximum green, for the planner and the actuator alike
+            from dataclasses import replace as _replace
+            run.rules = _replace(run.rules, max_green=float(spec["max_green"]))
+            for _attr in ("look", "fallback_look", "teacher_look"):
+                if hasattr(run, _attr):
+                    setattr(run, _attr, _replace(getattr(run, _attr), max_green=float(spec["max_green"])))
         if warm:
             run.warm = run.start_forecast = 3600.0
         if kind.startswith("mp:"):
@@ -331,7 +346,7 @@ def run_job(job, port):
         x = np.asarray([[row[0] for row in light.bins[a]] for light in run.lights for a in light.approaches], dtype=np.float32)
         tmp = f"{bins_file}.{os.getpid()}.npy"; np.save(tmp, x); os.replace(tmp, bins_file)
     return {"arm": arm, "condition": name, "scenario": scenario, "seed": seed, "wait": result["wait"], "wait_after": run.wait_after, "after": run.after, "statistics": run.statistics,
-            "forecast_error": run.forecast_error(), "saturation": run.saturation_degree(), "check_off": result["check_off"], "greens": len(run.green_durations),
+            "forecast_error": run.forecast_error(), "saturation": run.saturation_degree(), "check_off": result["check_off"], "greens": len(run.green_durations), "green_max": max(run.green_durations, default=None), "green_mean": round(sum(run.green_durations) / len(run.green_durations), 2) if run.green_durations else None,
             "seconds": round(time.time() - started, 1), "finished": round(time.time())}
 
 

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 800 veh/h each way along the arterial, 300 veh/h each way on every cross street. -->
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="15.28"/>
+    <flow id="nb0_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="SE0_S0" to="N0_NE0" departLane="best" departSpeed="max"/>
+    <flow id="nb1_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="SE1_S1" to="N1_NE1" departLane="best" departSpeed="max"/>
+    <flow id="nb2_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="SE2_S2" to="N2_NE2" departLane="best" departSpeed="max"/>
+    <flow id="nb3_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="SE3_S3" to="N3_NE3" departLane="best" departSpeed="max"/>
+    <flow id="sb0_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="NE0_N0" to="S0_SE0" departLane="best" departSpeed="max"/>
+    <flow id="sb1_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="NE1_N1" to="S1_SE1" departLane="best" departSpeed="max"/>
+    <flow id="sb2_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="NE2_N2" to="S2_SE2" departLane="best" departSpeed="max"/>
+    <flow id="sb3_0" type="car" begin="0" end="3600" period="exp(0.08300)" from="NE3_N3" to="S3_SE3" departLane="best" departSpeed="max"/>
+    <flow id="eb_0" type="car" begin="0" end="3600" period="exp(0.22200)" from="W_J0" to="J3_E" departLane="best" departSpeed="max"/>
+    <flow id="wb_0" type="car" begin="0" end="3600" period="exp(0.22200)" from="E_J3" to="J0_W" departLane="best" departSpeed="max"/>
+</routes>

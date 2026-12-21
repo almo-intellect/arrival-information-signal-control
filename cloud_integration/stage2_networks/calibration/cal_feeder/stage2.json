@@ -1,0 +1,27 @@
+{
+ "name": "cal_feeder",
+ "family": "calibration",
+ "design": "isolated signal, feeder 300 m upstream: tests of the views",
+ "builder": "c_networks.py",
+ "signals": 1,
+ "kmh": 50,
+ "xs": [
+  0.0
+ ],
+ "entry_m": 400.0,
+ "cross_m": 700.0,
+ "sidewalks": false,
+ "feeder_m": 300.0,
+ "feeder_programme": {
+  "cycle": 90,
+  "green": 74,
+  "yellow": 3,
+  "red": 13,
+  "offsets": {
+   "FW": 0,
+   "FE": 37
+  }
+ },
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0",
+ "tls_method": "netconvert"
+}

@@ -1,0 +1,175 @@
+{
+  "name": "cal_feeder",
+  "lanes": 2,
+  "intersections": [
+    {
+      "tl": "J0",
+      "x": 0.0,
+      "approaches": {
+        "n": {
+          "edge": "N0_J0",
+          "upstream": null,
+          "length": 689.6,
+          "lanes": 2,
+          "far_pos": 365.6,
+          "chain": [
+            {
+              "edge": "N0_J0",
+              "length": 689.6,
+              "to_stop": 0.0,
+              "feeder": null
+            },
+            {
+              "edge": "NE0_N0",
+              "length": 150.0,
+              "to_stop": 689.7,
+              "feeder": null
+            }
+          ]
+        },
+        "s": {
+          "edge": "S0_J0",
+          "upstream": null,
+          "length": 689.6,
+          "lanes": 2,
+          "far_pos": 365.6,
+          "chain": [
+            {
+              "edge": "S0_J0",
+              "length": 689.6,
+              "to_stop": 0.0,
+              "feeder": null
+            },
+            {
+              "edge": "SE0_S0",
+              "length": 150.0,
+              "to_stop": 689.7,
+              "feeder": null
+            }
+          ]
+        },
+        "w": {
+          "edge": "FW_J0",
+          "upstream": null,
+          "length": 289.6,
+          "lanes": 2,
+          "far_pos": 15.0,
+          "chain": [
+            {
+              "edge": "FW_J0",
+              "length": 289.6,
+              "to_stop": 0.0,
+              "feeder": null
+            },
+            {
+              "edge": "W_J0",
+              "length": 400.0,
+              "to_stop": 289.7,
+              "feeder": "FW"
+            }
+          ]
+        },
+        "e": {
+          "edge": "FE_J0",
+          "upstream": null,
+          "length": 289.6,
+          "lanes": 2,
+          "far_pos": 15.0,
+          "chain": [
+            {
+              "edge": "FE_J0",
+              "length": 289.6,
+              "to_stop": 0.0,
+              "feeder": null
+            },
+            {
+              "edge": "E_J0",
+              "length": 400.0,
+              "to_stop": 289.7,
+              "feeder": "FE"
+            }
+          ]
+        }
+      },
+      "phases": [
+        [
+          42.0,
+          "GGGgrrrrGGGgrrrr"
+        ],
+        [
+          3.0,
+          "yyyyrrrryyyyrrrr"
+        ],
+        [
+          42.0,
+          "rrrrGGGgrrrrGGGg"
+        ],
+        [
+          3.0,
+          "rrrryyyyrrrryyyy"
+        ]
+      ]
+    }
+  ],
+  "kpi_edges": [
+    "N0_J0",
+    "S0_J0",
+    "FW_J0",
+    "FE_J0"
+  ],
+  "spacing": 0.0,
+  "spacings": [],
+  "speed": 13.89,
+  "zone_length": 80.0,
+  "far_pos": 15.0,
+  "cross_lanes": 2,
+  "feeders": [
+    {
+      "tl": "FW",
+      "approach": "w",
+      "edge_in": "W_J0",
+      "edge_out": "FW_J0",
+      "inbound_link": 2,
+      "lanes": 2,
+      "offset": 0,
+      "phases": [
+        [
+          74.0,
+          "GGGG"
+        ],
+        [
+          3.0,
+          "GGyy"
+        ],
+        [
+          13.0,
+          "GGrr"
+        ]
+      ]
+    },
+    {
+      "tl": "FE",
+      "approach": "e",
+      "edge_in": "E_J0",
+      "edge_out": "FE_J0",
+      "inbound_link": 0,
+      "lanes": 2,
+      "offset": 37,
+      "phases": [
+        [
+          74.0,
+          "GGGG"
+        ],
+        [
+          3.0,
+          "yyGG"
+        ],
+        [
+          13.0,
+          "rrGG"
+        ]
+      ]
+    }
+  ],
+  "edge_note": "W_J0 and E_J0 are the entry edges before the feeders FW and FE (names kept for scenarios.arterial_routes); J0's main approaches are FW_J0 and FE_J0"
+}

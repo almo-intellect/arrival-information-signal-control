@@ -1,0 +1,30 @@
+{
+ "name": "na_rand3",
+ "family": "N-a",
+ "design": "random layout, generator seed 3",
+ "builder": "arterial/build_network.py",
+ "options": [
+  "--spacings",
+  "218,331,267",
+  "--kmh",
+  "55"
+ ],
+ "signals": 4,
+ "blocks_m": [
+  218.0,
+  331.0,
+  267.0
+ ],
+ "kmh": 55.0,
+ "block_travel_s": [
+  14.3,
+  21.7,
+  17.5
+ ],
+ "inside_training_ranges": {
+  "spacing": true,
+  "speed": true
+ },
+ "generator_seed": 3,
+ "netconvert": "Eclipse SUMO netconvert Version 1.24.0"
+}
